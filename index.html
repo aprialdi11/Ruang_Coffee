@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Coffee</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-cream font-sans">
+  <!-- HEADER -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="flex items-center gap-2">
+          <img src="logo/logoRuangCoffee.png" alt="Logo Ruang Coffee" class="h-10 w-auto">
+          <span class="font-display text-lg font-semibold text-emerald-800">Ruang Coffee</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 font-medium text-emerald-800">
+          <a href="#home" class="hover:text-primary">Home</a>
+          <a href="#menu" class="hover:text-primary">Menu</a>
+          <a href="#gallery" class="hover:text-primary">Gallery</a>
+          <a href="#about" class="hover:text-primary">About Us</a>
+          <a href="#location" class="hover:text-primary">Location</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section id="home"
+  class="pt-24 relative text-center bg-cover bg-center bg-no-repeat transition-all duration-1000 ease-in-out"
+  style="background-image: url('home/DSC07504.JPG');"
+>
+  <div class="bg-black/50 absolute inset-0"></div>
+  <div class="relative z-10 max-w-2xl mx-auto px-4 py-32 text-white">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      WELCOME TO <span class="block">RUANG COFFEE</span>
+    </h1>
+    <p class="text-lg mb-6">#MengisiRuangDiHati — Temukan ruangmu, di mana setiap cangkir merangkai kisah dan budaya kopi kekinian.</p>
+    <a href="#menu" class="btn-primary">Lihat Menu Kami </a>
+  </div>
+</section>
+
+<!-- SCRIPT GANTI BACKGROUND OTOMATIS -->
+<script>
+  const heroSection = document.getElementById('home');
+
+  // Ganti dengan gambar-gambar kamu sendiri
+  const bgImages = [
+    'home/DSC07504.JPG',
+    'home/DSC07412.JPG',
+    'home/DSC07547.JPG'
+  ];
+
+  let current = 0;
+
+  setInterval(() => {
+    current = (current + 1) % bgImages.length;
+    heroSection.style.backgroundImage = `url('${bgImages[current]}')`;
+  }, 5000); // Ganti gambar setiap 5 detik
+</script>
+
+
+
+  <!-- MENU -->
+<section id="menu" class="py-20 bg-[#FAF3E0] text-center">
+  <h2 class="text-3xl sm:text-4xl font-bold text-emerald-900 mb-6 leading-tight">
+    Sensasi Terbaik Sampai Akhir <br class="hidden sm:block"> RUANG COFFEE
+  </h2>
+
+  <a href="menu/daftar_menu.pdf" target="_blank" rel="noopener noreferrer"
+    class="inline-block mb-12 px-6 py-2 border border-emerald-900 text-emerald-900 rounded-md hover:bg-emerald-100 transition">
+    Lihat Menu Kami Lainnya
+  </a>
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
+    
+    <!-- Template Menu Item -->
+    <div class="bg-white rounded-xl shadow-md pt-10 pb-6 flex flex-col items-center transition-transform hover:scale-105">
+      <img src="menu/sanger.png" alt="Sanger Plus" class="w-48 h-48 object-contain -mt-16">
+      <div class="w-full bg-[#1C6C6D] text-white mt-6 py-4 px-3 rounded-b-xl text-center">
+        <h3 class="text-lg sm:text-xl font-bold">SANGER PLUS +</h3>
+        <p class="text-xs sm:text-sm mt-1">ESPRESSO WITH KRIM MILK OIL</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-md pt-10 pb-6 flex flex-col items-center transition-transform hover:scale-105">
+      <img src="menu/matcha1.png" alt="Matcha Greentea" class="w-48 h-48 object-contain -mt-16">
+      <div class="w-full bg-[#1C6C6D] text-white mt-6 py-4 px-3 rounded-b-xl text-center">
+        <h3 class="text-lg sm:text-xl font-bold">MATCHA GREENTEA</h3>
+        <p class="text-xs sm:text-sm mt-1 leading-snug">
+          MATCHA JAPAN WITH FRESH MILK  
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-md pt-10 pb-6 flex flex-col items-center transition-transform hover:scale-105">
+      <img src="menu/alpenliebe.png" alt="Alpenliebe Coffee" class="w-48 h-48 object-contain -mt-16">
+      <div class="w-full bg-[#1C6C6D] text-white mt-6 py-4 px-3 rounded-b-xl text-center">
+        <h3 class="text-lg sm:text-xl font-bold">ALPENLIEBE COFFEE</h3>
+        <p class="text-xs sm:text-sm mt-1 leading-snug">
+          SIGNATURE PALM SUGAR ESPRESSO & <br> ALPENLIEBE FLAVOR
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- GALLERY -->
+ <!-- GALLERY SECTION -->
+<section id="gallery" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-center text-3xl font-bold text-emerald-900 mb-12">Momen di <br><span class="text-4xl">RUANG COFFEE</span></h2>
+
+    <!-- LANDSCAPE GALLERY -->
+    <div class="mb-12">
+      <h3 class="text-xl font-semibold text-center text-emerald-800 mb-4">Foto Landscape</h3>
+      <div class="swiper landscape-swiper">
+        <div class="swiper-wrapper">
+          <!-- 6 FOTO LANDSCAPE -->
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape1.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape2.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape3.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape4.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape5.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape6.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape7.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape8.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape9.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/lanscape/lanscape10.jpg" class="w-full h-64 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-pagination mt-4"></div>
+      </div>
+    </div>
+
+    <!-- PORTRAIT GALLERY -->
+    <div>
+      <h3 class="text-xl font-semibold text-center text-emerald-800 mb-4">Foto Potret</h3>
+      <div class="swiper portrait-swiper">
+        <div class="swiper-wrapper">
+          <!-- 7 FOTO POTRET -->
+          <div class="swiper-slide"><img src="gallery/portrait/f1.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f2.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f3.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f4.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f5.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f6.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f7.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f8.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f9.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f10.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f11.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+          <div class="swiper-slide"><img src="gallery/portrait/f12.JPG" class="w-full h-80 object-cover rounded-lg shadow" alt=""></div>
+        </div>
+        <div class="swiper-pagination mt-4"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Swiper Initialization -->
+<script>
+  new Swiper('.landscape-swiper', {
+    slidesPerView: 1.2,
+    spaceBetween: 16,
+    pagination: {
+      el: '.landscape-swiper .swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      640: { slidesPerView: 2.5 },
+      1024: { slidesPerView: 3.5 },
+    },
+  });
+
+  new Swiper('.portrait-swiper', {
+    slidesPerView: 2,
+    spaceBetween: 16,
+    pagination: {
+      el: '.portrait-swiper .swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      640: { slidesPerView: 3 },
+      1024: { slidesPerView: 4 },
+    },
+  });
+</script>
+
+
+  <!-- ABOUT US -->
+  <section id="about" class="py-20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <img src="about/about-coffee.jpg" alt="Ruang Coffee" class="rounded-lg shadow-lg">
+      <div>
+        <h2 class="text-3xl font-bold text-emerald-900 mb-4">RUANG COFFEE</h2>
+        <p class="text-slate-700 mb-6 leading-relaxed">
+          Di sudut Jalan Melati, Pekanbaru, RUANG COFFEE bukan hanya kedai; ini adalah ruang hidup tempat budaya kopi bersemi. 
+          Kami menyeduh setiap cangkir dengan tulus, merangkai kisah beragam jiwa dari Gen Z hingga mereka yang mencari rehat.
+        </p>
+        <a href="#about" class="btn-primary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-8">
+
+    <!-- Kolom Kiri: Google Maps -->
+    <div>
+      <h2 class="text-3xl font-bold text-emerald-900 mb-2">Temukan Kami</h2>
+      <p class="text-slate-600 mb-4">
+        Akses mudah dan suasana nyaman
+      </p>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7202062992786!2d101.36829577496517!3d0.4888230639982998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d5a98f5ab218a5%3A0x786f88f7062cd596!2sRuang%20Coffee%20Pekanbaru!5e0!3m2!1sid!2sid!4v1722164200000!5m2!1sid!2sid"
+        width="100%"
+        height="300"
+        style="border:0;"
+        class="rounded-lg shadow"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+
+    <!-- Kolom Kanan: Kontak & Jam Operasional -->
+    <div class="bg-[#FAF3E0] rounded-lg p-6 shadow">
+      <h3 class="text-xl font-bold text-emerald-900 mb-4">
+        Kontak & Jam Operasional
+      </h3>
+      <ul class="text-slate-700 mb-4 space-y-1">
+        <li><strong>Alamat:</strong> Jl.Melati, didepan Masjid Baitul Alim, simpang Jl. Naga Sakti No.5, Kec. Tampan, Kota Pekanbaru, Riau 28295</li>
+        <li><strong>Telepon/WA:</strong> +62 821-7359-5249</li>
+        <li><strong>Email:</strong> steve_fender@rocketmail.com</li>
+        <li><strong>Instagram:</strong> @ruangcoffee.go</li>
+        <li><strong>TikTok:</strong> @ruangcoffee.go</li>
+      </ul>
+      <p class="font-semibold text-emerald-800">Jam Buka</p>
+      <p>Senin - Jumat: 10.00 - 22.00</p>
+      <p>Sabtu - Minggu: 10.00 - 23.00</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+<footer class="bg-emerald-900 text-white mt-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8">
+    
+    <!-- Kolom 1: Logo & Deskripsi -->
+    <div>
+      <div class="flex items-center gap-2 mb-4">
+        <img src="logo/logoRuangCoffee.png" alt="Ruang Coffee" class="h-10">
+        <span class="text-xl font-bold">Ruang Coffee</span>
+      </div>
+      <p class="text-sm text-emerald-100">
+        Temukan ruangmu, di mana setiap cangkir merangkai kisah dan budaya kopi kekinian.
+      </p>
+    </div>
+
+    <!-- Kolom 2: Navigasi -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4">Navigasi</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#home" class="hover:text-emerald-300">Home</a></li>
+        <li><a href="#menu" class="hover:text-emerald-300">Menu</a></li>
+        <li><a href="#gallery" class="hover:text-emerald-300">Gallery</a></li>
+        <li><a href="#about" class="hover:text-emerald-300">About Us</a></li>
+        <li><a href="#location" class="hover:text-emerald-300">Location</a></li>
+      </ul>
+    </div>
+
+    <!-- Kolom 3: Kontak & Sosial Media -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4">Kontak</h4>
+      <ul class="text-sm space-y-2">
+        
+        <!-- Alamat -->
+        <li>
+          📍 Jl. Melati, depan Masjid Baitul Alim, simpang Jl. Naga Sakti No.5, Pekanbaru, Riau
+        </li>
+
+        <!-- WhatsApp -->
+        <li class="flex items-center">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/whatsapp.svg" alt="WhatsApp" class="w-5 h-5 mr-2" style="filter: invert(1);" />
+          <a href="https://wa.me/6282173595249" target="_blank" class="hover:underline">+62 821-7359-5249</a>
+        </li>
+
+        <!-- Email -->
+        <li class="flex items-center">
+          <svg class="w-5 h-5 mr-2 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M1.5 6a3 3 0 0 1 3-3h15a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3V6zm3-.5a.5.5 0 0 0-.5.5v.217l8 5.333 8-5.333V6a.5.5 0 0 0-.5-.5h-15zM20.5 8.383l-7.612 5.07a1.5 1.5 0 0 1-1.776 0L3.5 8.383V18a.5.5 0 0 0 .5.5h15a.5.5 0 0 0 .5-.5V8.383z"/>
+          </svg>
+          <a href="mailto:steve_fender@rocketmail.com" class="hover:underline">steve_fender@rocketmail.com</a>
+        </li>
+
+        <!-- Instagram -->
+        <li class="flex items-center">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" class="w-5 h-5 mr-2" style="filter: invert(1);" />
+          <a href="https://www.instagram.com/ruangcoffee.go" target="_blank" class="hover:underline">@ruangcoffee.go</a>
+        </li>
+
+        <!-- TikTok -->
+        <li class="flex items-center">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tiktok.svg" alt="TikTok" class="w-5 h-5 mr-2" style="filter: invert(1);" />
+          <a href="https://www.tiktok.com/@ruangcoffee.go" target="_blank" class="hover:underline">@ruangcoffee.go</a>
+        </li>
+
+<!-- GoFood -->
+<li class="flex items-center space-x-2">
+  <img 
+    src="logo/logo_gofood.png" 
+    class="w-5 h-5 object-contain"
+  />
+  <a 
+    href="https://gofood.link/a/Q7vvUgN" 
+    target="_blank" 
+    class="hover:underline"
+  >
+    Order via GoFood
+  </a>
+</li>
+
+
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="border-t border-emerald-700 text-center py-4 text-sm text-emerald-200">
+    © 2025 Ruang Coffee. All Rights Reserved.
+  </div>
+</footer>
+
+
+</body>
+</html>
